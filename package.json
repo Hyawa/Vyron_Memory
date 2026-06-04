@@ -1,0 +1,25 @@
+{
+  "name": "vyron_memory",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+	"build": "tsc && vite build",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@heroiclabs/nakama-js": "^2.6.0",
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-opener": "^2",
+    "@tauri-apps/plugin-process": "^2.3.1",
+	"@vyron/memory-engine": "file:../vyron-memory-engine",
+    "phaser": "^4.1.0",
+    "ts-loader": "^8.0.14"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.4"
+  }
+}
